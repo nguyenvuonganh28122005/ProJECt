@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="-RBEH0X2412i8FKq0fhl">
+    <mxGraphModel dx="1241" dy="1804" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-1" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="370" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-2" edge="1" parent="1" source="hMnxZmwZe_uuJfKgjOpS-1" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=open;endSize=8;strokeColor=#ff0000;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="385" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-11" edge="1" parent="1" source="hMnxZmwZe_uuJfKgjOpS-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Chọn địa điểm&amp;nbsp; số khách" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-12" edge="1" parent="1" source="hMnxZmwZe_uuJfKgjOpS-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Chọn chế độ tìm (Theo giờ / Qua đêm / Theo ngày)" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-13" edge="1" parent="1" source="hMnxZmwZe_uuJfKgjOpS-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Nhập ngày, giờ&amp;nbsp; nhấn Tìm kiếm" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-15" edge="1" parent="1" source="hMnxZmwZe_uuJfKgjOpS-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Kiểm tra dữ liệu &amp;amp; tìm phòng trống" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-7" parent="1" style="swimlane;swimlaneCorners=1;html=1;childLayout=stackLayout;resizeParent=1;resizeParentMax=0;startSize=20;whiteSpace=wrap;" value="Tìm kiếm phòng" vertex="1">
+          <mxGeometry height="740" width="460" x="260" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-8" parent="hMnxZmwZe_uuJfKgjOpS-7" style="swimlane;swimlaneCorners=1;html=1;startSize=20;" value="Khách hàng" vertex="1">
+          <mxGeometry height="720" width="230" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-23" parent="hMnxZmwZe_uuJfKgjOpS-8" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Xem danh sách phòng" vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-25" parent="hMnxZmwZe_uuJfKgjOpS-8" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#ff0000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="115" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-26" edge="1" parent="hMnxZmwZe_uuJfKgjOpS-8" source="hMnxZmwZe_uuJfKgjOpS-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=4;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-9" parent="hMnxZmwZe_uuJfKgjOpS-7" style="swimlane;swimlaneCorners=1;html=1;startSize=20;" value="Hệ thống" vertex="1">
+          <mxGeometry height="720" width="230" x="230" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-21" edge="1" parent="hMnxZmwZe_uuJfKgjOpS-9" source="hMnxZmwZe_uuJfKgjOpS-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-22" connectable="0" parent="hMnxZmwZe_uuJfKgjOpS-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Có phòng" vertex="1">
+          <mxGeometry relative="1" x="-0.3622" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-14" parent="hMnxZmwZe_uuJfKgjOpS-9" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Kiểm tra phòng" vertex="1">
+          <mxGeometry height="80" width="80" x="50" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-20" parent="hMnxZmwZe_uuJfKgjOpS-9" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Hiện thị danh sách phòng" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-24" edge="1" parent="hMnxZmwZe_uuJfKgjOpS-7" source="hMnxZmwZe_uuJfKgjOpS-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-16" edge="1" parent="1" source="hMnxZmwZe_uuJfKgjOpS-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hMnxZmwZe_uuJfKgjOpS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hMnxZmwZe_uuJfKgjOpS-19" connectable="0" parent="hMnxZmwZe_uuJfKgjOpS-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Không có phòng" vertex="1">
+          <mxGeometry relative="1" x="-0.2547" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

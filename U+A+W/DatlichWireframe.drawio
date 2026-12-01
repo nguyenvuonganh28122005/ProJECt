@@ -1,0 +1,40 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="S4Hlpkm3qbnvfjY48Jrq">
+    <mxGraphModel dx="1241" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ĐẶT PHÒNG KHÁCH SẠN" vertex="1">
+          <mxGeometry height="30" width="160" x="70" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Theo giờ" vertex="1">
+          <mxGeometry height="40" width="160" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Qua đêm" vertex="1">
+          <mxGeometry height="40" width="160" x="254" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Theo ngày" vertex="1">
+          <mxGeometry height="40" width="160" x="430" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;div style=&quot;text-align: justify;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Nhập hoặc chọn gồm có :&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;-Ngày nhận phòng&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;-Giờ nhận phòng&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;-Thời gian sử dụng&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;-Số lượng khách và Số phòng&lt;/div&gt;&lt;div style=&quot;text-align: justify;&quot;&gt;-Họ và tên và Số điện thoại&lt;/div&gt;" vertex="1">
+          <mxGeometry height="370" width="350" x="80" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Phương thức thanh toán" vertex="1">
+          <mxGeometry height="40" width="170" x="70" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Thanh toán trực tuyến" vertex="1">
+          <mxGeometry height="60" width="200" x="80" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Thông tin phòng và ảnh phòng" vertex="1">
+          <mxGeometry height="360" width="200" x="600" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Tóm tắt đặt phòng" vertex="1">
+          <mxGeometry height="30" width="110" x="645" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="d7mUh_YwvfxkM7o2oxoh-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Xác nhận đặt phòng" vertex="1">
+          <mxGeometry height="40" width="120" x="645" y="450" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
